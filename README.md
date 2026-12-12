@@ -2,38 +2,30 @@
 
 # Mrered Cio
 
-AI 原生工程师 / 平台型产品构建者 / 跨领域实践者
+AI 智能体技能开发 / 文档工具与开源平台构建
 
 [![GitHub followers](https://img.shields.io/github/followers/Mrered?style=social)](https://github.com/Mrered)
 [![Resume](https://img.shields.io/badge/Resume-Mrered%2Fresume-0f766e?style=flat-square)](https://github.com/Mrered/resume)
-[![Presto](https://img.shields.io/badge/Project-Presto--io-b5432e?style=flat-square)](https://github.com/Presto-io)
+[![Presto Agent Skills](https://img.shields.io/badge/Project-Presto%20Agent%20Skills-b5432e?style=flat-square)](https://github.com/Presto-io/Presto-Agent-Skills)
 
 </div>
 
-## 我在做什么
+## 正在重点开发 [Presto Agent Skills](https://github.com/Presto-io/Presto-Agent-Skills)
 
-我正在把 AI 工作流、文档工程和平台化产品揉在一起，最近的主线是 [Presto-io](https://github.com/Presto-io)：一个 Markdown -> Typst -> PDF 的文档转换平台。
+我在 [Presto-io](https://github.com/Presto-io) 把教学、文档、研究和工程中的真实任务做成可复用的 AI 智能体技能。我负责梳理任务规则、编写技能说明、开发配套模板与校验脚本，并验证技能在目标环境里的行为。
 
-Presto-io 不只是一个转换器。它包含桌面端、Web 服务、官网、模板注册中心、官方模板、脚手架、开发者文档和 Agent Skills。我的工作重点是把这些部分组织成一个能持续演进的生态：
+### 整套技能如何设计
 
-- **主应用**：Go + SvelteKit + Wails，桌面端与 Web 端共享核心逻辑。
-- **模板系统**：用独立二进制协议连接 Go、Rust、TypeScript 等不同语言的模板。
-- **注册中心**：GitHub Actions + Python 生成静态 registry.json，通过 Cloudflare Pages/CDN 分发。
-- **安全模型**：official、verified、community、unrecorded 四级信任体系，配合 SHA256 校验、下载白名单、超时和最小环境执行。
-- **开发者体验**：维护 create-presto-template、多语言 starter、官方模板和完整模板开发规范。
-- **文档与官网**：用 Astro 官网、真实 UI Showcase 和集中式文档仓库服务用户、模板开发者和核心贡献者。
+- **统一定义，按需展开。** 以统一的 `SKILL.md` 定义任务何时触发、需要哪些输入、交付什么以及怎么验收。细则按需读，模板和脚本随技能目录分发，多步任务直接复用已有技能。
+- **可审阅、可验证地交付。** 让智能体处理判断和编排，把能重复执行的转换、排版与校验交给脚本。文档类任务先形成可审阅的 Markdown，产物通过检查后再交付。已实现版本管理的工作流会保留上一版，失败时保护已有成品。
+- **共用任务规则，按环境适配。** 让同一套任务规则服务不同智能体，安装路径、权限和工具依赖写入各端适配说明。用自动检查验证产物，用实机测试确认运行环境，涉及人工判断的环节保留审阅。
 
-## 我的工程方式
+### 技能一览
 
-我更关心系统是否能长期运转，而不是单次功能是否完成。
-
-| 方向 | 我关注的问题 |
-| --- | --- |
-| AI 原生开发 | 如何让 AI 参与真实工程，而不是只生成一次性代码 |
-| 平台架构 | 如何设计边界、协议、分发、权限和扩展机制 |
-| 自动化 | 如何把构建、测试、发布、文档和校验沉淀成流程 |
-| 文档工程 | 如何把 Markdown、Typst、模板和 AI Skills 连接起来 |
-| 教育场景 | 如何把软件能力落到公文、教案、课程计划和实训材料 |
+- **教学与教务**　[授课讲义](https://github.com/Presto-io/Presto-Agent-Skills/blob/main/skills/course-handout/SKILL.md)、[教学设计整包](https://github.com/Presto-io/Presto-Agent-Skills/blob/main/skills/teaching-design-package/SKILL.md)、[期末教学材料](https://github.com/Presto-io/Presto-Agent-Skills/blob/main/skills/end-of-term-teaching-materials/SKILL.md)、[调课单](https://github.com/Presto-io/Presto-Agent-Skills/blob/main/skills/tiaokedan/SKILL.md)、[学校课件](https://github.com/Presto-io/Presto-Agent-Skills/blob/main/skills/school-pptx/SKILL.md)、[学生证明](https://github.com/Presto-io/Presto-Agent-Skills/blob/main/skills/student-certificate/SKILL.md)
+- **职业发展与认证**　[毕业生简历](https://github.com/Presto-io/Presto-Agent-Skills/blob/main/skills/graduate-resume/SKILL.md)、[职业技能理论卷](https://github.com/Presto-io/Presto-Agent-Skills/blob/main/skills/vocational-theory-exam/SKILL.md)、[职业技能实操卷](https://github.com/Presto-io/Presto-Agent-Skills/blob/main/skills/vocational-practical-exam/SKILL.md)、[职业技能试卷包](https://github.com/Presto-io/Presto-Agent-Skills/blob/main/skills/vocational-exam-package/SKILL.md)
+- **研究与写作**　[深度研究](https://github.com/Presto-io/Presto-Agent-Skills/blob/main/skills/deep-research/SKILL.md)、[专业设置调研报告](https://github.com/Presto-io/Presto-Agent-Skills/blob/main/skills/professional-research-report/SKILL.md)、[循证工作总结](https://github.com/Presto-io/Presto-Agent-Skills/blob/main/skills/evidence-backed-work-summary/SKILL.md)、[公文](https://github.com/Presto-io/Presto-Agent-Skills/blob/main/skills/gongwen/SKILL.md)、[党员学习笔记](https://github.com/Presto-io/Presto-Agent-Skills/blob/main/skills/party-member-study-notes-cn/SKILL.md)
+- **工程维护**　[Presto 工具链与升级](https://github.com/Presto-io/Presto-Agent-Skills/blob/main/skills/presto-toolchain-and-upgrade/SKILL.md)
 
 ## 技术栈
 
@@ -51,6 +43,7 @@ Presto-io 不只是一个转换器。它包含桌面端、Web 服务、官网、
 
 | 项目 | 说明 |
 | --- | --- |
+| [Presto DSH Plugin](https://github.com/Presto-io/Presto-DSH-Plugin) | 面向 DeepSeek Harness 的 Presto 插件项目 |
 | [Presto](https://github.com/Presto-io/Presto) | Markdown -> Typst -> PDF 的桌面/Web 文档转换平台 |
 | [Presto Homepage](https://github.com/Presto-io/Presto-Homepage) | Astro 官网，嵌入真实 UI Showcase 与下载/文档入口 |
 | [template-registry](https://github.com/Presto-io/template-registry) | 模板发现、提取、编译预览、索引生成和 CDN 部署 |
